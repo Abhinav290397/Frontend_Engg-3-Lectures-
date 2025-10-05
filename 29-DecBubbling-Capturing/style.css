@@ -1,0 +1,21 @@
+#grand-parent{
+    height: 500px;
+    width: 500px;
+    border: 1px solid black;
+    background-color: rgb(14, 221, 240);
+    margin: 50px;
+}
+#parent{
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    margin: 100px;
+    background-color: rgb(12, 233, 45);
+}
+#children{
+    height: 150px;
+    width: 150px;
+    border: 1px solid black;
+    margin: 75px;
+    background-color: rgb(216, 62, 62);
+}

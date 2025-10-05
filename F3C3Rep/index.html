@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <button onclick="fetchDataAsync()">Fetch data using Async</button>
+    <button onclick="fetchDataThen()">Fetch data using .then</button>
+
+    <input type="text" id="searchInput" placeholder="Search....">
+
+    <button onclick="searchData()">Search</button>
+    <button onclick="sortData(marketCap)">Sort by market cap</button>
+    <button onclick="sortData(priceChange)">Sort by price change</button>
+
+    <table id="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>ID</th>
+                <th>Image</th>
+                <th>Symbol</th>
+                <th>Current Price</th>
+                <th>Total Volume</th>
+                <th>Market Cap</th>
+                <th>Price Change</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="./script.js"></script>
+</body>
+</html>

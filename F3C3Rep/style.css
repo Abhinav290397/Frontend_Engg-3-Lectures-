@@ -1,0 +1,14 @@
+#table{
+    border: 1px solid black;
+    width: 90vw;
+    height: 80vh;
+    margin-top: 80px;
+}
+th,tbody > tr > td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    color: white;
+    background-color: black;
+    margin: 420px;
+    text-align: center;
+}

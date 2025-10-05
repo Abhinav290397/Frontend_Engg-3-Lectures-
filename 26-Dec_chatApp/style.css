@@ -1,0 +1,111 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(252, 238, 220);
+}
+#form{
+    background-color: rgb(216, 239, 193);
+    width: 300px;
+    height: 300px;
+    border-radius: 10px;
+    margin-left: 40%;
+    display: none;
+    
+}
+.m1{
+    margin: 10px;
+    font-size: 18px;
+    font-weight: 700;
+}
+#username-input{
+    width: 170px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+}
+#btn{
+    margin-left: 100px;
+    margin-top: 150px;
+    background-color: limegreen;
+    color: whitesmoke;
+    border: none;
+    box-sizing: border-box;
+    padding: 8px;
+    border-radius: 5px;
+}
+#btn:hover{
+    cursor: pointer;
+}
+#btn:active{
+    background-color: rgb(22, 125, 22);
+    border: 1px solid ;
+    color: white;
+}
+#heading{
+    /*display: none;*/
+    font-size: 60px;
+    font-weight: 600;
+    margin-left:30% ;
+    color: limegreen;
+    margin-bottom: 30px;
+    text-shadow: 2px 3px rgb(55, 90, 2);
+}
+.messages{
+    display: flex;
+    flex-direction: column;
+    padding-top: 5px;
+    height: 85vh;
+    background-color:  rgb(189, 246, 132);
+    border-radius: 15px;
+}
+.msg{
+    margin: 8px;
+    padding: 8px;
+    background-color: white;
+    font-size: medium;
+    font-weight: 500;
+    width: fit-content;
+    border-radius: 8px;
+}
+.sent{
+    align-self: flex-end;
+}
+/*align-items - It is for all the children div inside flex container*/
+/*align-self - It is for the divs on which we want alignment should applied. */
+
+#footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(246, 223, 194);
+    height: 50px;
+}
+#msg-input{
+    box-sizing: border-box;
+    height: 40px;
+    width: 1380px;
+    margin-left: 20px;
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+}
+#btn-send{
+    height: 40px;
+    width: 80px;
+    background-color: limegreen;
+    color: white;
+    border: none;
+    font-size: larger;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+#btn-send:hover{
+    cursor: pointer;
+}
+#btn-send:active{
+    background-color: green;
+}
